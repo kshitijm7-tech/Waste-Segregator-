@@ -1,0 +1,8 @@
+# Core dependencies
+pyyaml>=6.0
+
+# YOLOv8 (Ultralytics) — needed for training & inference
+ultralytics>=8.0
+
+# OpenCV — needed for webcam capture & visualization
+opencv-python>=4.8
